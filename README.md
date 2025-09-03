@@ -1,6 +1,6 @@
 # Final-Examen Pratique - API & Spécification OpenAPI
 
-Ce dépôt contient le travail personnel pour l'examen Final d'API.
+Ce dépôt contient mon travail personnel pour l'examen Final d'API.
 
 ## Structure du projet
 
